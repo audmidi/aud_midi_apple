@@ -5,7 +5,7 @@
       "name": "base",
       "package": "helix",
       "ecosystem": null,
-      "resolvedVersion": "1.14.0",
+      "resolvedVersion": "1.18.0",
       "via": null,
       "hash": "0x6883da335b415f9d"
     },
@@ -85,9 +85,9 @@
       "name": "dna-gg",
       "package": "dna_gg",
       "ecosystem": "pub",
-      "resolvedVersion": "1.6.0",
+      "resolvedVersion": "1.8.0",
       "via": "dna-audanika",
-      "hash": "0xf809b20d01f13cce"
+      "hash": "0x8a5adeee7fc82ac9"
     },
     {
       "name": "dna-audanika",
@@ -108,26 +108,16 @@
   ],
   "claude": {
     "claudeMdInclude": null,
-    "claudeMdFromDna": true
+    "claudeMdFromDna": true,
+    "blockHash": "0x24c24315d2f20621"
   },
-  "baseVersion": "1.14.0",
+  "baseVersion": "1.18.0",
   "baseHash": "0x6883da335b415f9d",
+  "configHash": "0x9a0f3d6031d4aef1",
   "instances": [
     {
       "path": ".claude/CLAUDE_dna_gg.md",
       "hash": "0xa02925c2acb04f6c"
-    },
-    {
-      "path": ".claude/hooks/pm-prompts.json",
-      "hash": "0x988e344de6ee6200"
-    },
-    {
-      "path": ".claude/hooks/pm-prompts.mjs",
-      "hash": "0x6b8fdf7bbbf7c1a5"
-    },
-    {
-      "path": ".claude/settings.json",
-      "hash": "0x6c6b768c3e99e867"
     },
     {
       "path": ".claude/skills/blog/SKILL.md",
@@ -143,15 +133,15 @@
     },
     {
       "path": ".claude/skills/gg-commit/SKILL.md",
-      "hash": "0x7fbe4b075588fc4d"
+      "hash": "0x2110f9ea606b38cd"
     },
     {
       "path": ".claude/skills/gg-publish/SKILL.md",
-      "hash": "0x501ac99a5d586b58"
+      "hash": "0x7ea44a57ed7d2ae8"
     },
     {
       "path": ".claude/skills/gg-push/SKILL.md",
-      "hash": "0x140e1b8d6cbe222e"
+      "hash": "0xe9bf8d2d00371cf3"
     },
     {
       "path": ".claude/skills/gg-review/SKILL.md",
@@ -163,7 +153,7 @@
     },
     {
       "path": ".claude/skills/gg/SKILL.md",
-      "hash": "0x1eb3897cb31ec13b"
+      "hash": "0x99fd7df2f7156e96"
     },
     {
       "path": ".claude/skills/guide/SKILL.md",
@@ -207,7 +197,7 @@
     },
     {
       "path": ".prettierignore",
-      "hash": "0x76a83cb90bd5869d"
+      "hash": "0x818e0dce496d4ed1"
     },
     {
       "path": ".prettierrc",
@@ -243,7 +233,7 @@
     },
     {
       "path": "doc/guides/develop-guide.md",
-      "hash": "0x069177edfde873cf"
+      "hash": "0xff25fc9ec5bdd980"
     },
     {
       "path": "doc/guides/develop-without-ai-guide.md",
@@ -259,7 +249,7 @@
     },
     {
       "path": "doc/guides/for-ai/ai-dev-guide.md",
-      "hash": "0xd113faf9c159a549"
+      "hash": "0x946a3965c100017b"
     },
     {
       "path": "doc/guides/for-ai/ai-review-guide.md",
@@ -303,7 +293,7 @@
     },
     {
       "path": "doc/guides/install-guide/install-gg-workspace-guide.md",
-      "hash": "0x38265fb358c34596"
+      "hash": "0x32bfb87d860b4e81"
     },
     {
       "path": "doc/guides/install-guide/install-github-cli-guide.md",
